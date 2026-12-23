@@ -1,3 +1,14 @@
 *.pdf
 *.PDF
 *.zip
+build/
+*.bin
+*.elf
+*.map
+.vscode/
+.DS_Store
+Thumbs.db
+test/core_test
+test/dht22_test
+test/*.csv
+
